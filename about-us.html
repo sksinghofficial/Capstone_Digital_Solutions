@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+  <title>Capstone Digital Solutions</title>
+  <meta name="description" content="">
+  <meta name="keywords" content="">
+
+  <!-- Favicons -->
+  <link href="assets/img/favicon.png" rel="icon">
+  <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com" rel="preconnect">
+  <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&family=Rubik:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+    rel="stylesheet">
+
+  <!-- Vendor CSS Files -->
+  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+  <link href="assets/vendor/aos/aos.css" rel="stylesheet">
+  <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
+  <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
+
+  <!-- Main CSS File -->
+  <link href="assets/css/main.css" rel="stylesheet">
+  <!-- Masonry + Custom Colors CSS -->
+  <style>
+  /* Header */
+#header {
+  background-color: #ffffff !important;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+  padding: 18px 0;   /* pehle 10px tha, abhi 18px */
+}
+
+/* Logo image */
+  #header .logo img {
+  max-height: 60px;  /* default Bootstrap me 40px hota hai */
+  height: auto;
+  width: auto;
+}
+
+  /* Logo text */
+  #header .sitename {
+    color: #2847e6 !important;
+  }
+
+  /* Navmenu */
+  #navmenu {
+    background-color: #ffffff !important;
+  }
+
+  #navmenu ul li a {
+    color: #2847e6 !important;
+    font-weight: 500;
+    padding: 8px 15px;
+    border-radius: 6px;
+    transition: all 0.3s ease;
+  }
+
+  /* Hover & Active */
+  #navmenu ul li a:hover,
+  #navmenu ul li a.active {
+    background-color: #2847e6 !important;
+    color: #ffffff !important;
+  }
+
+  /* Mobile nav toggle (hamburger icon) */
+  .mobile-nav-toggle {
+    color: #2847e6 !important;
+    font-size: 24px;
+    cursor: pointer;
+  }
+
+  /* Blog Button */
+  .btn-primary {
+    background-color: #2847e6 !important;
+    border-color: #2847e6 !important;
+    color: #fff !important;
+    padding: 8px 18px;
+    font-weight: 500;
+    border-radius: 6px;
+    transition: all 0.3s ease;
+  }
+
+  .btn-primary:hover {
+    background-color: #1935b8 !important; /* Darker shade on hover */
+    border-color: #1935b8 !important;
+    color: #fff !important;
+  }
+
+
+    .masonry {
+      column-count: 2;
+      column-gap: 1rem;
+    }
+
+    .card-item {
+      display: inline-block;
+      width: 100%;
+      padding: 1.5rem;
+      margin-bottom: 1rem;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .card-item:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 6px 16px rgba(0, 0, 0, 0.15);
+    }
+
+    /* Custom colors */
+    .seo-card {
+      background-color: #8eb2ff;
+    }
+
+    /* Rich Blue */
+    .lead-card {
+      background-color: #d3d3d3;
+    }
+
+    /* Deep Red */
+    .social-card {
+      background-color: #2847e6;
+    }
+
+    /* Modern Cyan/Blue */
+    .apps-card {
+      background-color: #808080;
+    }
+
+    .extra-card {
+      background-color: #404040;
+    }
+
+    /* Vibrant Green */
+
+    .small-card {
+      min-height: 160px;
+    }
+
+    .medium-card {
+      min-height: 220px;
+    }
+
+    .tall-card {
+      min-height: 280px;
+    }
+/* Hero slider fixed height */
+#heroCarousel {
+  height: 80vh;   /* 20% kam */
+  background: #fff; /* background clean */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Images inside carousel */
+#heroCarousel .carousel-item img {
+  max-height: 80vh;  /* limit height */
+  width: auto;       /* width auto adjust hogi */
+  max-width: 100%;   /* screen se bahar na jaye */
+  object-fit: contain; /* image bilkul crop nahi hogi */
+  margin: 0 auto;    /* center align */
+}
+
+
+  </style>
+</head>
+<body class="index-page">
+ <header id="header" class="header d-flex align-items-center fixed-top text-white">
+  <div class="container position-relative d-flex align-items-center justify-content-between">
+
+    <a href="index.html" class="logo d-flex align-items-center me-auto me-xl-0 text-white text-decoration-none">
+       <img src="assets/img/logo/Logo.png" alt=""> 
+      <h1 class="sitename m-0 fw-bold text-primary">Capstone Digital Solutions</h1>
+    </a>
+
+    <nav id="navmenu" class="navmenu ms-auto">
+      <ul class="d-flex list-unstyled m-0">
+        <li><a href="https://demo.xprtdigi.com/" class="active text-white text-decoration-none px-2">Home</a></li>
+        <li><a href="https://demo.xprtdigi.com/about-us.html" class="text-white text-decoration-none px-2">About</a></li>
+        <li><a href="#" class="text-white text-decoration-none px-2">Services</a></li>
+        <li><a href="#" class="text-white text-decoration-none px-2">Contact</a></li>
+      </ul>
+      <i class="mobile-nav-toggle d-xl-none bi bi-list text-white"></i>
+    </nav>
+
+<a class="btn btn-primary ms-3 text-white" href="#" style="color:#fff !important;">Blog</a>
+  </div>
+</header>
+<!-- ======= Banner Section ======= -->
+<section class="hero-section text-white text-center d-flex align-items-center justify-content-center" 
+  style="background: url('assets/img/about/CDS_About Us Pg_Banner.jpg') center/contain no-repeat, #fff; height: 100vh;">
+  <div class="container">
+  </div>
+</section>
+
+
+
+<!-- ======= About Us Section (Text Only) ======= -->
+<section class="about-section py-3">
+  <div class="container">
+    <div class="row justify-content-center">
+      <div class="col-lg-10">
+                  <h2 class="fw-bold mb-3" style="color: #2847e6;">Who We Are</h2>
+
+        <p>Capstone Digital Solutions is all about devising and designing the most effective strategy for our clients who have reposed their trust on us to help them get their websites to rank on Page One of search engine results.</p>
+        <p>In the online world, quality traffic is what matters more than any other kind of traffic because high quality and relevant traffic is the most genuine source of top quality LEADS. We can say with authority that just one quality visitor is many times better as a prospect than 1,000 visitors that are irrelevant to your business.</p>
+        <p>Our founding team comprises highly experienced professionals who have grown with the industry since its early days. Dev Kumar Dutta and Rashmi Dutta have hands-on experience of handling the most challenging content management and marketing projects for clients from different parts of the country as well as the world.</p>
+        <p>We are fortunate to have a highly skilled and experienced team of digital marketing professionals for whom, both the means and ends matter equally. Navneet Singh manages SEO activities while Sachin Kumar is responsible for website development for our clients. We adhere to legitimate and fair play, adopting only authentic tools and techniques for SEO, PPC, and website development.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ======= Our Team Section ======= -->
+<section class="four-image-section py-5">
+  <div class="container">
+    <div class="row justify-content-center">
+      <div class="col-lg-10">
+        <!--<h2 class="fw-bold mb-4" style="color:#2847e6;">Meet Our Team</h2>-->
+        <div class="row g-4">
+          <div class="col-md-3 col-sm-6 text-center">
+            <div class="ratio ratio-1x1">
+              <img src="https://randomuser.me/api/portraits/men/32.jpg" class="img-fluid rounded border shadow" alt="Team Member 1">
+            </div>
+            <h5 class="mt-2 mb-1 fw-bold">John Doe</h5>
+            <p class="text-muted small mb-0">SEO Specialist</p>
+          </div>
+          <div class="col-md-3 col-sm-6 text-center">
+            <div class="ratio ratio-1x1">
+              <img src="https://randomuser.me/api/portraits/women/44.jpg" class="img-fluid rounded border shadow" alt="Team Member 2">
+            </div>
+            <h5 class="mt-2 mb-1 fw-bold">Sarah Lee</h5>
+            <p class="text-muted small mb-0">Marketing Expert</p>
+          </div>
+          <div class="col-md-3 col-sm-6 text-center">
+            <div class="ratio ratio-1x1">
+              <img src="https://randomuser.me/api/portraits/men/76.jpg" class="img-fluid rounded border shadow" alt="Team Member 3">
+            </div>
+            <h5 class="mt-2 mb-1 fw-bold">David Kim</h5>
+            <p class="text-muted small mb-0">Web Developer</p>
+          </div>
+          <div class="col-md-3 col-sm-6 text-center">
+            <div class="ratio ratio-1x1">
+              <img src="https://randomuser.me/api/portraits/women/68.jpg" class="img-fluid rounded border shadow" alt="Team Member 4">
+            </div>
+            <h5 class="mt-2 mb-1 fw-bold">Emily Clark</h5>
+            <p class="text-muted small mb-0">Content Strategist</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+
+<!-- ======= Mission & Vision Section ======= -->
+<section class="mission-vision-section py-5 bg-light">
+  <div class="container">
+    <div class="row justify-content-center">
+      <div class="col-lg-10">
+        <div class="row g-4">
+          <div class="col-md-6">
+            <div class="card h-100 shadow border-0">
+              <div class="card-body">
+                <h3 class="card-title fw-bold" style="color: #2847e6;">Mission</h3>
+                <p class="card-text">Ensure that we deliver on our promise of Page One Ranking for websites we manage and promote within acceptable timelines.</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6">
+            <div class="card h-100 shadow border-0">
+              <div class="card-body">
+                <h3 class="card-title fw-bold" style="color: #2847e6;">Vision</h3>
+                <p class="card-text">Contribute to a more reliable, authentic and legitimate digital marketing industry globally with our best practices.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+  <footer id="footer" class="footer position-relative dark-background">
+
+    <div class="container footer-top">
+      <div class="row gy-4">
+        <div class="col-lg-5 col-md-12 footer-about">
+          <a href="index.html" class="logo d-flex align-items-center">
+            <span class="sitename">Capstone Digital Solutions</span>
+          </a>
+          <p>Cras fermentum odio eu feugiat lide par naso tierra. Justo eget nada terra videa magna derita valies darta
+            donna mare fermentum iaculis eu non diam phasellus.</p>
+          <div class="social-links d-flex mt-4">
+            <a href=""><i class="bi bi-twitter-x"></i></a>
+            <a href=""><i class="bi bi-facebook"></i></a>
+            <a href=""><i class="bi bi-instagram"></i></a>
+            <a href=""><i class="bi bi-linkedin"></i></a>
+          </div>
+        </div>
+
+        <div class="col-lg-2 col-6 footer-links">
+          <h4>Useful Links</h4>
+          <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#">About us</a></li>
+            <li><a href="#">Services</a></li>
+            <li><a href="#">Terms of service</a></li>
+            <li><a href="#">Privacy policy</a></li>
+          </ul>
+        </div>
+
+        <div class="col-lg-2 col-6 footer-links">
+          <h4>Our Services</h4>
+          <ul>
+            <li><a href="#">Web Design</a></li>
+            <li><a href="#">Web Development</a></li>
+            <li><a href="#">Product Management</a></li>
+            <li><a href="#">Marketing</a></li>
+            <li><a href="#">Graphic Design</a></li>
+          </ul>
+        </div>
+
+        <div class="col-lg-3 col-md-12 footer-contact text-center text-md-start">
+          <h4>Contact Us</h4>
+          <p>A108 Adam Street</p>
+          <p>New York, NY 535022</p>
+          <p>United States</p>
+          <p class="mt-4"><strong>Phone:</strong> <span>+1 5589 55488 55</span></p>
+          <p><strong>Email:</strong> <span>info@example.com</span></p>
+        </div>
+
+      </div>
+    </div>
+
+    <div class="container copyright text-center mt-4">
+      <p>© <span>Copyright</span> <strong class="px-1 sitename">MyWebsite</strong> <span>All Rights Reserved</span></p>
+      <div class="credits">
+        <!-- All the links in the footer should remain intact. -->
+        <!-- You can delete the links only if you've purchased the pro version. -->
+        <!-- Licensing information: https://bootstrapmade.com/license/ -->
+        <!-- Purchase the pro version with working PHP/AJAX contact form: [buy-url] -->
+        Designed by <a href="#"></a>
+      </div>
+    </div>
+
+  </footer>
+
+  <!-- Scroll Top -->
+  <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i
+      class="bi bi-arrow-up-short"></i></a>
+
+  <!-- Vendor JS Files -->
+  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/vendor/php-email-form/validate.js"></script>
+  <script src="assets/vendor/aos/aos.js"></script>
+  <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
+  <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
+  <script src="assets/vendor/purecounter/purecounter_vanilla.js"></script>
+
+  <!-- Main JS File -->
+  <script src="assets/js/main.js"></script>
+</body>
+
+</html>
