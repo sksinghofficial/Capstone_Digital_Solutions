@@ -4,7 +4,7 @@ Theme URI: https://yoursite.com/
 Author: Your Name
 Author URI: https://yoursite.com/
 Description: A custom WordPress theme for Capstone Digital Solutions.
-Version: 1.0.1
+Version: 1.0
 License: GNU General Public License v2 or later
 Text Domain: capstone-digital
 */
@@ -215,10 +215,14 @@ Text Domain: capstone-digital
 /* ✅ Background Colors (adjusted for better contrast with text) */
 .seo-card {
   background-color: #bcbdc3; /* Blue */
+	color:#4b5563 !important;
+}
+.seo-card h5{
+	color:#4b5563 !important;
 }
 
 .lead-card {
-  background-color: #374151; /* Dark Gray */
+  background-color: #76a0fd; /* Dark Gray */
 }
 
 .apps-card {
@@ -326,6 +330,18 @@ Text Domain: capstone-digital
   background: #3b82f6;
   color: #fff;
 }
-
+.elementskit-box-style-content {
+    max-width: 1024px;   /* text ki max width */
+    margin: 0 auto;     /* section ke beech me rahega */
+    padding-left: 40px; /* left se thoda andar */
+    text-align: justify; /* neat dono side alignment */
+    line-height: 1.7;
+    font-size: 16px;
+}
+.elementskit-info-box-title {
+    text-align: left;   /* heading left aligned */
+    margin-bottom: 20px;
+    padding-left: 40px; /* heading bhi same alignment follow kare */
+}
 
 
